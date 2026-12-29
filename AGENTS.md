@@ -19,7 +19,6 @@
 - Formatting changes must never alter wording, meaning, punctuation, or
   content. Only Markdown structure and layout may change.
 - Do not reflow fenced code blocks or inline code spans.
-- Keep list items readable and indented consistently.
 - If a post is already using this style, preserve it during future edits.
 
 ## General
