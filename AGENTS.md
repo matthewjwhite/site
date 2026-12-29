@@ -4,13 +4,16 @@
 
 - For markdown files under `content/blog/`, keep prose in semantic line
   breaks: one sentence or clause per line when practical.
-- Keep lines readable with a natural paragraph shape.
-- Aim for roughly 100 characters where practical, but do not force a hard
-  maximum.
-- Prefer grammatical sentence or clause breaks over rigid width.
-- Avoid paragraph tails of 1-3 words when a nearby clause break can
-  keep the shape natural; allow short tails only when the alternative
-  would be much longer or more awkward.
+- Break prose into short grammatical phrases, often putting each sentence
+  fragment or clause on its own line. Lines may be substantially shorter than
+  100 characters when that keeps the reading rhythm clear.
+- Do not combine neighboring clauses or sentences merely to make lines longer.
+  Break long sentences at natural clause boundaries and let short rhetorical
+  sentences stand on their own lines.
+- Preserve intentional paragraph pacing, including short standalone sentences
+  and rhetorical transitions.
+- Keep lines readable with a natural paragraph shape rather than aiming for a
+  particular line width.
 - Preserve front matter formatting as-is unless the user asks for a
   broader cleanup.
 - Formatting changes must never alter wording, meaning, punctuation, or
