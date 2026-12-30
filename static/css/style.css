@@ -379,7 +379,12 @@ body.light {
     background: linear-gradient(to bottom, var(--accent), var(--accent2));
 }
 
-.section h3 {
+.section h1,
+.section h2,
+.section h3,
+.section h4,
+.section h5,
+.section h6 {
     margin: 0 0 10px 0;
     font-size: 13px;
     letter-spacing: 0.4px;
