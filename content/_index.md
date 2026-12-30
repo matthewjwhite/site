@@ -3,7 +3,7 @@ title: Home
 ---
 
 {{< section >}}
-### about 👋
+#### about 👋
 
 Software engineer from the United States 🇺🇸.
 
@@ -15,13 +15,13 @@ Dog dad 🐶, VHS collector 📼, ham radio enthusiast 📻.
 {{< /section >}}
 
 {{< section >}}
-### skills 🧰
+#### skills 🧰
 go · python · linux 🐧 ·
 kubernetes · terraform · docker
 {{< /section >}}
 
 {{< section >}}
-### hobbies 🌐
+#### hobbies 🌐
 philosophy · ham radio ·
 travel · music · horror movies 🧟
 {{< /section >}}
