@@ -19,7 +19,7 @@ Camping is generally way cheaper than a hotel
 and gives you access to amazing views that you can't get from a hotel room.
 
 Having the knowledge and equipment to live in the elements
-for a few days can also be extremely useful.
+for a few days can also be life-saving.
 This isn't just a hypothetical, it's a reality:
 in 2024, Hurricane Helene devastated my home state,
 leaving thousands displaced.
@@ -120,13 +120,13 @@ For a few years I actually lost interest in the hobby.
 I had purchased the General license manual,
 but put it down after finding it harder to follow than the Technician license manual.
 Years passed until I found that my uncle had gotten his General license and was on his way to becoming an Amateur Extra.
-I realized I had to step it up or face a buying a new manual (the question bank resets every few years).
+I realized I had to step it up or face buying a new manual (the question bank resets every few years).
 
 I ended up passing the test,
 but not as smoothly as I would have hoped.
 In the end, I relied way more on memorization via [hamstudy.org](https://hamstudy.org/) than I would have liked to.
 The electronics concepts and math are significantly  more complicated
-in the General manual than the Technician.
+in the General manual than Technician.
 This left me with a much harder time after passing the test to figure out what to buy.
 
 Though the experience was initially a little defeating, I nonetheless persisted.
@@ -196,7 +196,7 @@ For each of these components, I landed on the following:
       You can sling it in a tree, but that can require a little finesse.
       I decided to go with a mast to keep antenna deployment simple.
     * This mast had the best height-to-weight ratio
-      for what I could realistically see my self hiking around with
+      for what I could realistically see myself hiking around with
       in a backpack.
       It extends to 6m and condenses to only 16 inches.
 
@@ -232,11 +232,11 @@ Notice how much shorter the wires are here 😅.
 You live and you learn!_
 
 
-### (Finally) Time to Setup
+### (Finally) Time to Set Up
 
 After installing the Powerpole connector, it was _finally_ time to get on the air!
 
-I tied the antenna winder to the top of the mast with a simple loop with paracord
+I tied the antenna winder to the top of the mast with paracord
 and slowly drew out the antenna as far back as I could.
 Eventually I hit the end of my backyard, unable to get a solid sloping configuration.
 The antenna is 60 feet,
@@ -260,7 +260,7 @@ if I could find anyone transmitting. Unfortunately, nothing.
 It's possible this was due to bad atmospheric conditions or my poor antenna setup.
 I checked the band conditions on [w5mmw.net](https://solar.w5mmw.net/),
 which reported that 40m was good.
-I switched to the 40m band on my radio, hit `TUNE`, and I immediately noticed some strong signals.
+I switched to the 40m band on my radio, hit `TUNE`, and immediately noticed some strong signals.
 Clearly I had done something right!
 
 I came across an operator calling "CQ POTA"
