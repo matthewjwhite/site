@@ -7,21 +7,22 @@ title: Home
 
 Software engineer from the United States 🇺🇸.
 
-Professional interests include system design, cloud-native systems, and SRE.
-
-Dog dad 🐶, VHS collector 📼, ham radio enthusiast 📻.
+This site covers my professional and personal interests.
+Check my [blog](/blog) for what I've been up to.
 
 **All words written by me and all opinions are my own.**
+Page source [here](https://github.com/matthewjwhite/site).
 {{< /section >}}
 
 {{< section >}}
 #### skills 🧰
-go · python · linux 🐧 ·
-kubernetes · terraform · docker
+go · python · system design 🖌️ · sre ·
+linux 🐧 · kubernetes · terraform
 {{< /section >}}
 
 {{< section >}}
 #### hobbies 🌐
-philosophy · ham radio ·
-travel · music · horror movies 🧟
+[ham radio](/blog/ham-radio-journey) · philosophy 🏛️ ·
+travel · vhs 📼 · music ·
+hiking · coffee ☕
 {{< /section >}}
